@@ -191,7 +191,7 @@ Stands for: <b>Corresponding Parts of Congruent Triangles are Congruent</b>.
 
 When to use it: <b>ONLY AFTER</b> you have already proved two triangles are congruent using SSS, SAS, ASA, or AAS. 
 Once the triangles are proven identical, CPCTC lets you conclude that any other matching sides or angles are also equal.
-</p>
+</p>\
 
 <h4>Special Triangle Theorems</h4>\
 <h4 class="aqua">Isosceles Triangle Theorem</h4>\
@@ -219,3 +219,34 @@ A midline (or midsegment) connects the midpoints of two sides of a triangle. It 
 <b>Half-Length</b>: Its length is always half the length of the third side.
 </p>
 `);
+
+addToRoot(`
+<h4>Geometric Constructions & Two-Column Proofs</h4><br>
+<h4 class="aqua">Triangle Secondary Parts & Centers</h4>
+<div class="grid2">
+    <p><b>Secondary Part</b></p>
+    <p><b>What It Does</b></p>
+    <p><b>Triangle Center</b></p>
+    <p><b>Key Property</b></p>
+
+    <p>Perpendicular Bisector</p>
+    <p>Cuts a side in half at a 90\u00B0 angle (doesn't have to hit a vertex).</p>
+    <p>Circumcenter</p>
+    <p>Equidistant from all 3 vertices (corners).</p>
+
+    <p>Angle Bisector</p>
+    <p>Cuts a vertex angle into two equal angles.</p>
+    <p>Incenter</p>
+    <p>Equidistant from all 3 sides (always inside the triangle).</p>
+
+    <p>Median</p>
+    <p>Connects a vertex to the midpoint of the opposite side.</p>
+    <p>Centroid</p>
+    <p>Center of gravity, and divides each median into a 2:1 ratio.</p>
+
+    <p>Altitude</p>
+    <p>Goes from a vertex perpendicular 90\u00B0 to the opposite side.</p>
+    <p>Orthocenter</p>
+    <p>Represents the triangle's height, and can fall outside obtuse triangles.</p>
+</div>
+`, false);
