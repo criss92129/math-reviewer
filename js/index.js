@@ -79,14 +79,14 @@ Apply quadratic functions and equations to solve real-life word problems.
 
 addToRoot(`\
 <h4>Trapezoid & Kite Properties</h4>\
-<h5>Trapezoid: </h5>\
+<h4 class="aqua">Trapezoid: </h4>\
 <img src="imgs/Trapezoid.png" class="trapezoid">
 `);
 
 insertList(trapezoidProperties);
 
 addToRoot(`
-<h5>Kite: </h5>\
+<h4 class="aqua">Kite: </h4>\
 <img src="imgs/Kite.png" class="kite">
 `);
 
@@ -94,7 +94,7 @@ insertList(kiteProperties);
 
 addToRoot(`
 <h4>Reasoning & Quadrilateral Problems</h4>\
-<h5>Isosceles Trapezoid: </h5>\
+<h4 class="aqua">Isosceles Trapezoid: </h4>\
 `);
 
 insertList(isoscelesTrapezoid);
@@ -102,14 +102,14 @@ insertList(isoscelesTrapezoid);
 addToRoot(`
 <p>Trapezoid Midsegment (Median) Formula:</p>
 <img src="imgs/median-formula.png">
-<h5>Kite: </h5>\
+<h4 class="aqua">Kite: </h4>\
 `);
 
 insertList(kiteProperties2);
 
 addToRoot(`
 <br>
-<h5>Inductive vs. Deductive Reasoning</h5>
+<h4 class="aqua">Inductive vs. Deductive Reasoning</h4>
 <div class="grid">
     <p><b>Feature</b></p>
     <p><b>Inductive Reasoning</b></p>
@@ -131,7 +131,7 @@ addToRoot(`
 
 addToRoot(`
 <h4>Triangle Congruence & CPCTC</h4>\
-<h5>Undefined vs. Defined Terms</h5>\
+<h4 class="aqua">Undefined vs. Defined Terms</h4>\
 <p>\
 <b>Undefined Terms (described, not formally defined):</b>
 
@@ -145,7 +145,7 @@ addToRoot(`
 • Angle Bisector: A ray that divides an angle into two equal angles.
 • Perpendicular Lines: Lines that intersect to form 90\u00B0 right angles.
 </p>
-<h5>Common Postulates & Theorems:</h5>\
+<h4 class="aqua">Common Postulates & Theorems:</h4>\
 <p>
 • Reflexive Property: A side or angle is congruent to itself (AB \u2245 AB). Used when two triangles share a side or angle.
 • Vertical Angles Theorem: Opposite angles formed by two intersecting lines are always congruent.
@@ -155,7 +155,7 @@ addToRoot(`
 `);
 
 addToRoot(`\
-<h5>Triangle Congruence</h5>
+<h4 class="aqua">Triangle Congruence</h4>
 <div class="grid">
     <p><b>Rule</b></p>
     <p><b>Meaning</b></p>
@@ -182,3 +182,40 @@ addToRoot(`\
     <p>Right triangle, tick marks for the matching hyponetuse and leg.</p>
 </div>
 `, false);
+
+addToRoot(`
+<p><i>Do note that congruence postulates/theorems such as AAA (Angle-Angle-Angle) and SSA (Side-Side-Angle) do NOT prove triangle congruence! (not real postulates/theorems)</i></p> 
+<h4 class="aqua">CPCTC</h4>\
+<p>\
+Stands for: <b>Corresponding Parts of Congruent Triangles are Congruent</b>.
+
+When to use it: <b>ONLY AFTER</b> you have already proved two triangles are congruent using SSS, SAS, ASA, or AAS. 
+Once the triangles are proven identical, CPCTC lets you conclude that any other matching sides or angles are also equal.
+</p>
+
+<h4>Special Triangle Theorems</h4>\
+<h4 class="aqua">Isosceles Triangle Theorem</h4>\
+<p>\
+An isosceles triangle has at least two equal sides (legs) and one base.
+
+<b>Base Angles Theorem</b>: If two sides of a triangle are congruent, then the angles opposite those sides (the base angles) are also congruent.
+
+<b>Converse</b>: If two angles of a triangle are congruent, then the sides opposite them are congruent.
+</p>
+<h4 class="aqua">Perpendicular Bisector Theorem</h4>\
+<p>\
+A perpendicular bisector is a line that cuts a segment into two equal halves at a 90\u00B0 angle.
+
+<b>Theorem</b>: Any point located on the perpendicular bisector of a segment is equidistant (the exact same distance) from both endpoints of that segment.
+
+<b>Converse</b>: If a point is equidistant from the endpoints of a segment, it lies on the segment's perpendicular bisector.
+</p>
+<h4 class="aqua">Triangle Midline (Midsegment) Theorem</h4>\
+<p>\
+A midline (or midsegment) connects the midpoints of two sides of a triangle. It has two key properties:
+
+<b>Parallel</b>: It is always parallel to the third side (the base).
+
+<b>Half-Length</b>: Its length is always half the length of the third side.
+</p>
+`);

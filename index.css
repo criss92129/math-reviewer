@@ -93,7 +93,6 @@ img.kite {
     width: 100%;
     box-sizing: border-box;
 }
-
 .grid p {
     margin: 0;                
     background-color: #244949;
@@ -101,4 +100,7 @@ img.kite {
     min-width: 0;
     overflow-wrap: break-word;
     box-sizing: border-box;
+}
+.aqua {
+    color: aquamarine
 }
