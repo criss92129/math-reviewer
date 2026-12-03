@@ -282,34 +282,87 @@ insertList(proving);
 
 addToRoot(`
 <br>
-<h5>Example: </h5>
+<h4 class="aqua">Example: </h4>
 <p>
-Given: M is the midpoint of AB, and AM \u2245 BM\) with CM \u22A5 AB.<br>
-Prove: \u2220A \u2245 \u2220B
+Given: <i>M</i> is the midpoint of <i>AB</i>, and <i>AM \u2245 BM</i> with <i>CM</i> \u22A5 <i>AB</i>.<br>
+Prove: <i>\u2220A \u2245 \u2220B</i>
 </p>
 <div class="grid" style="--column: 1;">
     <p><b>Statements</b></p>
     <p><b>Reasons</b></p>
 
-    <p>1. M is the midpoint of AB, and CM \u22A5 AB</p>
+    <p>1. <i>M</i> is the midpoint of <i>AB</i>, and <i>CM \u22A5 AB</i></p>
     <p>1. Given</p>
 
-    <p>2. AM \u2245 BM</p>
+    <p>2. <i>AM \u2245 BM</i></p>
     <p>2. Definition of Midpoint</p>
 
-    <p>3. \u2220CMA and \u2220CMB are right angles</p>
+    <p>3. <i>\u2220CMA and \u2220CMB</i> are right angles</p>
     <p>3. Definition of Perpendicular Lines</p>
 
-    <p>4.\u2220CMA \u22A5 \u2220CMB</p>
+    <p>4. <i>\u2220CMA \u22A5 \u2220CMB</i></p>
     <p>4. All Right Angles Are Congruent</p>
 
-    <p>5. CM \u22A5 CM</p>
+    <p>5. <i>CM \u22A5 CM</i></p>
     <p>5. Reflexive Property</p>
 
-    <p>6. \u2220MA \u22A5 \u2220CMB</p>
+    <p>6. <i>\u2220MA \u22A5 \u2220CMB</i></p>
     <p>6. SAS Congruence Postulate</p>
 
-    <p>7. \u2220A \u2245 \u2220B</p>
+    <p>7. <i>\u2220A \u2245 \u2220B</i></p>
     <p>7. CPCTC</p>
 </div>
 `, false);
+
+addToRoot(`
+<h4 id="com6">6. Modeling & Basic Quadratic Graphs (4pts.)</h4>\
+<h4 class="aqua">6.1. Recognizing Quadratic Relationships</h4>
+<p>\
+A relationship is quadratic if the highest exponent of the variable is 2 (x<sup>2</sup>)).
+Standard form of a quadratic equation: <i>ax<sup>2</sup> + bx + c = 0</i>
+Note that <i>x</i> is a variable, and <i>a, b, and c</i> are real numbers, and x \u2260 0.
+</p>
+`);
+
+addToRoot(`
+<h4 class="aqua">6.2. Graphing Basic Quadratic Equations</h4>
+<p>The graph of any quadratic function is a U-shaped curve called a <b>parabola</b>.</p>
+<div class="grid" style="--column: 2;">
+    <p><b>Equation Form</b></p>
+    <p><b>Vertex (Turning Point)</b></p>
+    <p><b>How It Moves from <i>y = x<sup>2</sup></i></b></p>
+
+    <p><i>y = ax<sup>2</sup></i></p>
+    <p><i>(0, 0)</i></p>
+    <p>Basic parabola centered at the origin. Opens up if <i>a > 0</i>, down if <i>a < 0</i>.</p>
+
+    <p><i>y = ax<sup>2</sup> + b</i></p>
+    <p><i>(0, b)</i></p>
+    <p>Shifts up <i>b</i> units if <i>+b</i> or down <i>b</i> units if <i>-b</i>.</p>
+
+    <p><i>y = a(x - b)<sup>2</sup></i></p>
+    <p><i>(b, 0)</i></p>
+    <p>Shifts right <i>b</i> units (if <i>x - b</i>) or left <i>b</i> units (if <i>x + b</i>). (Reversed basically)</p>
+</div>
+`, false);
+
+addToRoot(`
+<h4 class="aqua">6.3. Standard Way To Graph</h4>\
+<p>\
+1. Find and plot the vertex using the table above.
+2. Pick two <i>x</i>-values to the left and two <i>x</i>-values to the right of the vertex and solve for <i>y</i>.
+3. Plot the 5 points and connect them with a smooth U-curve (never a sharp "V").
+</p>
+`);
+
+/* table template
+<div class="grid" style="--column: 2;">
+    <p><b></b></p>
+    <p><b></b></p>
+    <p><b></b></p>
+
+    <p></p>
+    <p></p>
+    <p></p>
+</div>
+*/
