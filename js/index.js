@@ -1,32 +1,54 @@
 const { mathRoot } = $.idCamelToKebab;
 
 const trapezoidProperties = [
-    "Has 1 pair of non-parallel sides (the legs).",
-    "Has 1 pair of parallel sides (the bases).",
-    "Consecutive angles of the same leg are supplementary."
+    "Has 1 pair of <b>non-parallel</b> sides (the legs).",
+    "Has 1 pair of <b>parallel sides</b> (the bases).",
+    "<b>Consecutive angles</b> of the <b>same leg</b> are <b>supplementary</b>."
 ];
 
 const kiteProperties = [
-    "Has 2 distinct, congruent, adjacent sides.",
-    "Has 2 diagonals, longer one being the line of symmetry.",
-    "1 pair of opposite angles are congruent (located where non-equal sides meet).",
-    "The diagonals are perpendicular.",
-    "The longer diagonal bisects the opposite angles.",
-    "The longer diagonal bisects the other."
+    "Has 2 distinct, <b>congruent</b>, <b>adjacent</b> sides.",
+    "Has 2 diagonals, longer one being the <b>line of symmetry</b>.",
+    "1 pair of opposite angles are <b>congruent</b> (located where non-equal sides meet).",
+    "The diagonals are <b>perpendicular<b>.",
+    "The longer diagonal bisects the <b>opposite angles</b>.",
+    "The longer diagonal bisects the <b>other diagonal</b>."
 ];
 
 const isoscelesTrapezoid = [
-    "Legs (non-parallel sides) are congruent (equal).",
-    "Base angles are congruent (the top two angles match and the bottom two angles match).",
-    "Adjacent angles between the parallel bases add up to 180\u00B0(supplementary).",
-    "Diagonals are congruent."
+    "<b>Legs</b> (non-parallel sides) are <b>congruent</b> (equal).",
+    "<b>Base angles</b> are <b>congruent</b> (the top two angles match and the bottom two angles match).",
+    "<b>Adjacent angles</b> between the parallel bases <b>add up to 180\u00B0</b> (supplementary).",
+    "<b>Diagonals</b> are <b>congruent</b>."
 ];
 
 const kiteProperties2 = [
-    "Two pairs of adjacent sides are congruent.",
-    "One pair of opposite angles (between the unequal sides) is congruent.",
-    "Diagonals intersect at a 90\u00B0 angle (perpendicular).",
-    "The main diagonal bisects (cuts in half) the cross diagonal and the angles at its ends."
+    "Two pairs of adjacent sides are <b>congruent</b>.",
+    "One pair of opposite angles (between the unequal sides) is <b>congruent</b>.",
+    "Diagonals intersect at a <b>90\u00B0 angle</b> (perpendicular).",
+    "The main diagonal <b>bisects</b> (cuts in half) the cross diagonal and the angles at its ends."
+];
+
+const proving = [
+    `Start with "<b>Given</b>": Every proof begins with the information stated in the problem (Reason: Given).`,
+    `
+    Unpack vocabulary words: Look for keywords in the Given and translate them into congruent parts:<br>
+	<tab></tab>\u21B3 "<b>Midpoint</b>" -> Definition of Midpoint <br><tab></tab><tab></tab>(gives two equal segments).<br>
+	<tab></tab>\u21B3 "<b>Bisects</b>" -> Definition of Segment/Angle Bisector (gives two equal parts).<br>
+	<tab></tab>\u21B3 "<b>Perpendicular</b>" -> Definition of Perpendicular Lines <br><tab></tab><tab></tab>(gives 90\u00B0 right angles).
+    `,
+    `
+    Look for hidden "free" parts in the diagram:<br>
+	<tab></tab>\u21B3 Shared side/angle -> Reflexive Property (BD \u2245 BD).<br>
+	<tab></tab>\u21B3 Bowtie/X-intersection -> Vertical Angles Theorem.<br>
+	<tab></tab>\u21B3 Parallel lines -> Alternate Interior Angles Theorem
+    `,
+    `
+    Conclude the proof:<br>
+    <tab></tab>\u21B3 Always the same as the very thing you're trying to <br><tab></tab><tab></tab>prove.<br>
+	<tab></tab>\u21B3 Use SSS, SAS, ASA, AAS, or HL to prove (\u25B3ABC \u2245 <br><tab></tab><tab></tab>\u25B3DEF).<br>
+	<tab></tab>\u21B3 If the proof asks for a single side or angle (not a <br><tab></tab><tab></tab>triangle), add one final step using CPCTC.
+    `
 ];
 
 function insertList(array){
@@ -34,7 +56,7 @@ function insertList(array){
 
     array.forEach(property => {
         const { li } = $.element;
-        li.textContent = property;
+        li.innerHTML = property;
         ul.appendChild(li);
     });
 
@@ -48,79 +70,79 @@ addToRoot(`\
 <h3>Overview for topics that are included in the Term Exam:</h3>\
 <p>\
 
-<b>Trapezoid & Kite Properties (3pts.)</b>
+<a href="#com1">1. Trapezoid & Kite Properties (3pts.)</a>
 Analyze the relationships of the properties of trapezoids and kites by looking at how their sides, angles, and diagonals relate to each other.
 
-<b>Reasoning & Quadrilateral Problems (3pts.)</b>
+<a href="#com2">2. Reasoning & Quadrilateral Problems (3pts.)</a>
 Solve problems using the properties of trapezoids and kites. Tell the difference between inductive reasoning (using patterns) and deductive reasoning (using facts and rules) when making proofs.
 
-<b>Triangle Congruence & CPCTC (3pts.)</b>
+<a href="#com3">3. Triangle Congruence & CPCTC (3pts.)</a>
 Use geometry rules to prove that two triangles are congruent (identical). Apply CPCTC (Corresponding Parts of Congruent Triangles are Congruent) to show that matching parts of congruent triangles are equal.
 
-<b>Special Triangle Theorems (3pts.)</b>
+<a href="#com4">4. Special Triangle Theorems (3pts.)</a>
 Solve geometric problems using specific rules for right triangles, isosceles triangles, perpendicular bisectors, and triangle midlines.
 
-<b>Constructions & Two-Column Proofs (10pts.)</b>
+<a href="#com5">5. Constructions & Two-Column Proofs (10pts.)</a>
 Draw geometric figures (like segments, angles, and triangle centers) and explain why each step works. Write formal two-column proofs to show that triangles or their matching parts are congruent, containing statements and reasons.
 
-<b>Modeling & Basic Quadratic Graphs (4pts.)</b>
+<a href="#com6">6. Modeling & Basic Quadratic Graphs (4pts.)</a>
 Use quadratic equations to represent real-world situations. Graph basic quadratic equations on a coordinate plane.
 
-<b>Parabola Features & Equation Forms (13pts.)</b>
+<a href="#com7">7. Parabola Features & Equation Forms (13pts.)</a>
 Identify key parts of a parabola, such as its vertex (turning point), intercepts, and direction, from a graph or equation. Convert quadratic equations between standard form and vertex form.
 
-<b>Graphing & Transforming Parabolas (4pts.)</b>
+<a href="#com8">8. Graphing & Transforming Parabolas (4pts.)</a>
 Sketch the graph of a quadratic equation. Explain how changing the numbers (a, h, and k) in vertex form shifts, stretches, or flips the curve.
 
-<b>Quadratic Word Problems (3pts.)</b>
+<a href="#com9">9. Quadratic Word Problems (3pts.)</a>
 Apply quadratic functions and equations to solve real-life word problems.
 </p>
 `);
 
 addToRoot(`\
-<h4>Trapezoid & Kite Properties</h4>\
-<h4 class="aqua">Trapezoid: </h4>\
+<h4 id="com1">1. Trapezoid & Kite Properties (3pts.)</h4>\
+<h4 class="aqua">1.1. Trapezoid: </h4>\
 <img src="imgs/Trapezoid.png" class="trapezoid">
 `);
 
 insertList(trapezoidProperties);
 
 addToRoot(`
-<h4 class="aqua">Kite: </h4>\
+<h4 class="aqua">1.2. Kite: </h4>\
 <img src="imgs/Kite.png" class="kite">
 `);
 
 insertList(kiteProperties);
 
 addToRoot(`
-<h4>Reasoning & Quadrilateral Problems</h4>\
-<h4 class="aqua">Isosceles Trapezoid: </h4>\
+<h4 id="com2">2. Reasoning & Quadrilateral Problems (3pts.)</h4>\
+<h4 class="aqua">2.1. Isosceles Trapezoid: </h4>\
 `);
 
 insertList(isoscelesTrapezoid);
 
 addToRoot(`
 <p>Trapezoid Midsegment (Median) Formula:</p>
-<img src="imgs/median-formula.png">
-<h4 class="aqua">Kite: </h4>\
+<img src="imgs/median-formula.png" class="formula">
+<h4 class="aqua">2.2. Kite: </h4>\
 `);
 
 insertList(kiteProperties2);
 
 addToRoot(`
 <br>
-<h4 class="aqua">Inductive vs. Deductive Reasoning</h4>
-<div class="grid">
+<h4 class="aqua">2.3. Inductive vs. Deductive Reasoning</h4>
+<div class="grid" style="--column: 2";>
     <p><b>Feature</b></p>
     <p><b>Inductive Reasoning</b></p>
     <p><b>Deductive Reasoning</b></p>
 
     <p><b>How it works</b></p>
-    <p>Starts with specific examples/patterns to form a general rule.</p>
-    <p>Starts with general rules/facts/theorems to reach a specific conclusion.</p>
+    <p>Starts with specific examples / patterns to form a general rule.</p>
+    <p>Starts with general rules / facts / theorems to reach a specific conclusion.</p>
 
     <p><b>Reliability</b></p>
-    <p>Conclusion is probable (can be proven false with one counterexample).</p>
+    <p>Conclusion is probable (can be proven false with one counter example).</p>
     <p>Conclusion is guaranteed true (if the starting facts are true).</p>
 
     <p><b>Example</b></p>
@@ -130,8 +152,8 @@ addToRoot(`
 `, false);
 
 addToRoot(`
-<h4>Triangle Congruence & CPCTC</h4>\
-<h4 class="aqua">Undefined vs. Defined Terms</h4>\
+<h4 id="com3">3. Triangle Congruence & CPCTC (3pts.)</h4>\
+<h4 class="aqua">3.1. Undefined vs. Defined Terms</h4>\
 <p>\
 <b>Undefined Terms (described, not formally defined):</b>
 
@@ -145,7 +167,7 @@ addToRoot(`
 • Angle Bisector: A ray that divides an angle into two equal angles.
 • Perpendicular Lines: Lines that intersect to form 90\u00B0 right angles.
 </p>
-<h4 class="aqua">Common Postulates & Theorems:</h4>\
+<h4 class="aqua">3.2. Common Postulates & Theorems:</h4>\
 <p>
 • Reflexive Property: A side or angle is congruent to itself (AB \u2245 AB). Used when two triangles share a side or angle.
 • Vertical Angles Theorem: Opposite angles formed by two intersecting lines are always congruent.
@@ -155,8 +177,8 @@ addToRoot(`
 `);
 
 addToRoot(`\
-<h4 class="aqua">Triangle Congruence</h4>
-<div class="grid">
+<h4 class="aqua">3.3. Triangle Congruence</h4>
+<div class="grid" style="--column: 2";>
     <p><b>Rule</b></p>
     <p><b>Meaning</b></p>
     <p><b>Visual Clue</b></p>
@@ -185,7 +207,7 @@ addToRoot(`\
 
 addToRoot(`
 <p><i>Do note that congruence postulates/theorems such as AAA (Angle-Angle-Angle) and SSA (Side-Side-Angle) do NOT prove triangle congruence! (not real postulates/theorems)</i></p> 
-<h4 class="aqua">CPCTC</h4>\
+<h4 class="aqua">3.4. CPCTC</h4>\
 <p>\
 Stands for: <b>Corresponding Parts of Congruent Triangles are Congruent</b>.
 
@@ -193,37 +215,34 @@ When to use it: <b>ONLY AFTER</b> you have already proved two triangles are cong
 Once the triangles are proven identical, CPCTC lets you conclude that any other matching sides or angles are also equal.
 </p>\
 
-<h4>Special Triangle Theorems</h4>\
-<h4 class="aqua">Isosceles Triangle Theorem</h4>\
+<h4 id="com4">4. Special Triangle Theorems (3pts.)</h4>\
+<h4 class="aqua">4.1. Isosceles Triangle Theorem</h4>\
 <p>\
 An isosceles triangle has at least two equal sides (legs) and one base.
 
 <b>Base Angles Theorem</b>: If two sides of a triangle are congruent, then the angles opposite those sides (the base angles) are also congruent.
-
 <b>Converse</b>: If two angles of a triangle are congruent, then the sides opposite them are congruent.
 </p>
-<h4 class="aqua">Perpendicular Bisector Theorem</h4>\
+<h4 class="aqua">4.2. Perpendicular Bisector Theorem</h4>\
 <p>\
 A perpendicular bisector is a line that cuts a segment into two equal halves at a 90\u00B0 angle.
 
 <b>Theorem</b>: Any point located on the perpendicular bisector of a segment is equidistant (the exact same distance) from both endpoints of that segment.
-
 <b>Converse</b>: If a point is equidistant from the endpoints of a segment, it lies on the segment's perpendicular bisector.
 </p>
-<h4 class="aqua">Triangle Midline (Midsegment) Theorem</h4>\
+<h4 class="aqua">4.3. Triangle Midline (Midsegment) Theorem</h4>\
 <p>\
 A midline (or midsegment) connects the midpoints of two sides of a triangle. It has two key properties:
 
 <b>Parallel</b>: It is always parallel to the third side (the base).
-
 <b>Half-Length</b>: Its length is always half the length of the third side.
 </p>
 `);
 
 addToRoot(`
-<h4>Geometric Constructions & Two-Column Proofs</h4><br>
-<h4 class="aqua">Triangle Secondary Parts & Centers</h4>
-<div class="grid2">
+<h4 id="com5">5. Geometric Constructions & Two-Column Proofs (10pts.)</h4><br>
+<h4 class="aqua">5.1. Triangle Secondary Parts & Centers</h4>
+<div class="grid" style="--column: 3;">
     <p><b>Secondary Part</b></p>
     <p><b>What It Does</b></p>
     <p><b>Triangle Center</b></p>
@@ -231,7 +250,7 @@ addToRoot(`
 
     <p>Perpendicular Bisector</p>
     <p>Cuts a side in half at a 90\u00B0 angle (doesn't have to hit a vertex).</p>
-    <p>Circumcenter</p>
+    <p>Circum-center</p>
     <p>Equidistant from all 3 vertices (corners).</p>
 
     <p>Angle Bisector</p>
@@ -246,7 +265,51 @@ addToRoot(`
 
     <p>Altitude</p>
     <p>Goes from a vertex perpendicular 90\u00B0 to the opposite side.</p>
-    <p>Orthocenter</p>
+    <p>Ortho-center</p>
     <p>Represents the triangle's height, and can fall outside obtuse triangles.</p>
+</div>
+`, false);
+
+addToRoot(`
+<h4 class="aqua">5.2. How to Build a Two-Column Proof</h4>\
+<p>
+A two-column proof has Statements (what is true) on the left and Reasons (why it is true) on the right.
+
+Take note that these proofs always:
+`);
+
+insertList(proving);
+
+addToRoot(`
+<br>
+<h5>Example: </h5>
+<p>
+Given: M is the midpoint of AB, and AM \u2245 BM\) with CM \u22A5 AB.<br>
+Prove: \u2220A \u2245 \u2220B
+</p>
+<div class="grid" style="--column: 1;">
+    <p><b>Statements</b></p>
+    <p><b>Reasons</b></p>
+
+    <p>1. M is the midpoint of AB, and CM \u22A5 AB</p>
+    <p>1. Given</p>
+
+    <p>2. AM \u2245 BM</p>
+    <p>2. Definition of Midpoint</p>
+
+    <p>3. \u2220CMA and \u2220CMB are right angles</p>
+    <p>3. Definition of Perpendicular Lines</p>
+
+    <p>4.\u2220CMA \u22A5 \u2220CMB</p>
+    <p>4. All Right Angles Are Congruent</p>
+
+    <p>5. CM \u22A5 CM</p>
+    <p>5. Reflexive Property</p>
+
+    <p>6. \u2220MA \u22A5 \u2220CMB</p>
+    <p>6. SAS Congruence Postulate</p>
+
+    <p>7. \u2220A \u2245 \u2220B</p>
+    <p>CPCTC</p>
 </div>
 `, false);
