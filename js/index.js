@@ -117,6 +117,7 @@ insertList(kiteProperties);
 addToRoot(`
 <h4 id="com2">2. Reasoning & Quadrilateral Problems (3pts.)</h4>\
 <h4 class="aqua">2.1. Isosceles Trapezoid: </h4>\
+<img src="imgs/isosceles-trapezoid.png" class="trapezoid">
 `);
 
 insertList(isoscelesTrapezoid);
@@ -303,10 +304,10 @@ Prove: <i>\u2220A \u2245 \u2220B</i>
     <p>4. <i>\u2220CMA \u22A5 \u2220CMB</i></p>
     <p>4. All Right Angles Are Congruent</p>
 
-    <p>5. <i>CM \u22A5 CM</i></p>
+    <p>5. <i>CM \u2245 CM</i></p>
     <p>5. Reflexive Property</p>
 
-    <p>6. <i>\u2220MA \u22A5 \u2220CMB</i></p>
+    <p>6. <i>\u2220MA \u2245 \u2220CMB</i></p>
     <p>6. SAS Congruence Postulate</p>
 
     <p>7. <i>\u2220A \u2245 \u2220B</i></p>
