@@ -465,7 +465,7 @@ addToRoot(`
     <p><b>Width (Stretch / Shrink)</b></p>
     <p>
     If <i>|a| > 1</i> : Graph gets narrower (vertical stretch).<br>
-    If <i>0 < |a| < 1</i>: Graph gets wider (vertical shrink/compression).
+    If <i>0 < |a| < 1</i>: Graph gets wider (vertical shrink / compression).
     </p>
 
     <p><b><i>h</i></b></p>
