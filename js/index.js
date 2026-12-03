@@ -310,6 +310,6 @@ Prove: \u2220A \u2245 \u2220B
     <p>6. SAS Congruence Postulate</p>
 
     <p>7. \u2220A \u2245 \u2220B</p>
-    <p>CPCTC</p>
+    <p>7. CPCTC</p>
 </div>
 `, false);

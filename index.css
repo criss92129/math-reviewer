@@ -70,7 +70,7 @@ nav {
     to   { transform: translateY(105vh) rotate(var(--angle)) }
 }
 #math-root {
-    max-width: calc(90dvw);
+    max-width: 90dvw;
 }
 ul {
     font-size: clamp(0.375rem, 1vw + 0.7rem, 1rem);
@@ -96,6 +96,7 @@ img.formula {
 }
 .grid {
     display: grid;
+    max-width: min(90dvw, 900px);
     grid-template-columns: minmax(75px, 0.7fr) repeat(calc(var(--column)), minmax(0, 1fr));
     background-color: rgb(201, 173, 115);
     border: 1px solid rgb(201, 173, 115);
