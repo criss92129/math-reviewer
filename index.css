@@ -90,6 +90,14 @@ img.formula {
     width: 25dvh;
     height: 7vh;
 }
+img.q-formula {
+    width: 20dvh;
+    height: 8vh;
+}
+img.q-formula-example {
+    width: 30dvh;
+    height: 50vh;
+}
 .grid {
     display: grid;
     max-width: min(91dvw, 900px);

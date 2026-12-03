@@ -430,7 +430,26 @@ y = (x<sup>2</sup> - 6x ___) + 5 ___
 6 / 2 = 3<sup>2</sup> = 9
 y = (x<sup>2</sup> - 6x + 9) + 5 - 9
 y = (x - 3)<sup>2</sup> - 4 <small>*Remember to take note of the b's polarity!*</small>
-</i></p>
+</i>
+
+<b>(Optional Review) Example (when <i>a</i> \u2260 0)</b>:<i>
+h = -(b/2a)
+y = 2x<sup>2</sup> - 12x + 11
+h = -(-12/2(2))
+h = -(-12/4)
+h = -(-3)
+h = 3
+x = h
+y = 2(3)<sup>2</sup> - 12(3) + 11
+y = 2(9) - 36 + 11
+y = 18 - 36 + 11
+y = -7
+y = k
+k = -7
+
+a = 2, h = 3, k = -7
+y = 2(x - 3)<sup>2</sup> - 7
+</i>
 <h4 class="aqua">7.2.2. Vertex Form => Standard Form</h4>
 <p>\
 1. Expand the squared binomial using this formula:
@@ -464,7 +483,7 @@ addToRoot(`
     <p><b>Size of <i>|a|</i></b></p>
     <p><b>Width (Stretch / Shrink)</b></p>
     <p>
-    If <i>|a| > 1</i> : Graph gets narrower (vertical stretch).<br>
+    If <i>|a| > 1</i>: Graph gets narrower (vertical stretch).<br>
     If <i>0 < |a| < 1</i>: Graph gets wider (vertical shrink / compression).
     </p>
 
@@ -485,6 +504,76 @@ addToRoot(`
     </p>
 </div>
 `, false);
+
+addToRoot(`
+<h4 id="com9"><a href="#overview">9. Finding Zeros & Solving Quadratic Equations (4pts.)</a></h4>
+<h4 class="aqua">9.1. Finding Zeros Graphically vs. Algebraically</h4>\
+<p>\
+The zeros of a quadratic function are the x-intercepts, and the <i>x</i>-values where <i>y = 0</i> (where the parabola crosses or touches the x-axis).
+<b>Graphically (From a Graph)</b>:
+<tab></tab>\u21B3 2 zeros: Parabola crosses the x-axis at two points.
+<tab></tab>\u21B3 1 zero: Vertex sits directly on the x-axis.
+<tab></tab>\u21B3 0 zeros: Parabola stays completely above or below the x-axis.
+<b>Algebraically (From Factored Form <i>y = a(x - r<sub>1</sub>)(x - r<sub>2</sub>)</i>)</b>:
+Set each factor equal to <i>0</i> and solve (Zero Product Property).
+Example:
+<i>y = (x - 4)(x + 2)
+<tab></tab>\u21B3 x - 4 = 0</i> and <i>x + 2 = 0
+<tab></tab><tab></tab>\u21B3</i> Zeros: <i>x = 4</i> and <i>x = -2</i>
+<h4 class="aqua">9.2. Three Algebraic Methods to Solve Quadratic Equations</h4>\
+<h4>9.2.1. Extracting Square Roots</h4>\
+<p>\
+Best used when: There is no <i>bx</i> term (equation looks like <i>ax<sup>2</sup> + c = 0</i> or <i>a(x - h)<sup>2</sup> = k</i>).
+Steps: Isolate the squared term, take the square root of both sides, and include <i>\u00B1</i>.
+Example: Solve <i>2x<sup>2</sup> - 18 = 0
+2x<sup>2</sup>=18
+<tab></tab>\u21B3 x<sup>2</sup>=9
+<tab></tab><tab></tab>\u21B3 x=\u00B1\u221A9
+<tab></tab><tab></tab><tab></tab>\u21B3 x= 3, -3</i>
+</p>
+<h4>9.2.2. Factoring</h4>\
+<p>\
+Best used when: The equation is set to <i>0</i> (<i>ax<sup>2</sup> + bx + c = 0</i>) and factors cleanly into integers.
+Steps: Set equation to <i>0</i>, factor into two binomials, and set each factor equal to <i>0</i>.
+Example: Solve <i>x<sup>2</sup> - 5x - 14 = 0</i>
+1. Find two numbers that multiply to <i>-14</i> and add to <i>-5</i>: 
+<tab></tab>\u21B3 <i>-7</i> and <i>+2</i>.
+2. Factor: <i>(x - 7)(x + 2) = 0</i>
+3. Solve each factor: <i>x = 7, -2</i>
+</p>
+<h4>9.2.3. Using the Quadratic Formula</h4>\
+<p>\
+Best used when: The equation cannot be factored easily (works on every quadratic equation).
+Formula: For <i>ax<sup>2</sup> + bx + c = 0</i>:
+</p>
+<img src="imgs/quadratic-formula.png" class="q-formula">
+<p>Example: 3x<sup>2</sup> - 13x + 4 = 0</p>\
+<img src="imgs/q-formula-example.jfif" class="q-formula-example">
+
+<h4 id="com10"><a href="#overview">10. Quadratic Word Problems (3pts.)</a></h4>\
+<p>\
+When analyzing a quadratic word problem, <b>start by identifying what the variables x and y represent</b> in the story (such as time and height, or width and area), then <b>look closely at what the question is actually asking you to find.</b> 
+If the problem uses key words like <i>maximum, minimum, highest, lowest, or peak</i>, it is asking for the vertex (h, k), in where h tells you <i>when</i> or <i>at what measurement it happens</i>, and k gives you the actual maximum or minimum amount. 
+On the other hand, if the problem asks when something <i>hits the ground, reaches zero, or asks you to find the dimensions</i> for a given area or total, you need to set up an equation and solve for the zeros (roots), making sure to discard any negative answers that wouldn't make sense in real life (like negative time or negative length).
+
+<b>Example: The product of two consecutive positive integers is <i>72</i>. Find the numbers.</b><i>
+Let x be the first integer, then the second integer is x + 1
+Meaning:
+x = x
+y = x + 1
+x * y = 72
+
+Then the solution would be: 
+x(x + 1) = 72
+x<sup>2</sup> + x = 72
+x<sup>2</sup> + x - 72 = 0
+9 + (-8) = 1
+9 * -8 = 72
+(x + 9)(x - 8) = 0
+<tab></tab>\u21B3 x = -9 or x = 8.
+Since they must be positive, the numbers are 8 and 9.
+</i></p>
+`);
 
 /* table template
 <div class="grid" style="--column: 2;">
