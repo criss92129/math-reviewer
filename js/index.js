@@ -98,7 +98,7 @@ Sketch the graph of a quadratic equation. Explain how changing the numbers (a, h
 
 <a href="#com10"10">10. Quadratic Word Problems (3pts.)</a>
 Apply quadratic functions and equations to solve real-life word problems.
-</p>\
+</p>
 <h4 id="com1"><a href="#overview">1. Trapezoid & Kite Properties (3pts.)</a></h4>\
 <h4 class="aqua">1.1. Trapezoid: </h4>\
 <img src="imgs/Trapezoid.png" class="trapezoid">
@@ -138,8 +138,8 @@ addToRoot(`
     <p><b>Deductive Reasoning</b></p>
 
     <p><b>How it works</b></p>
-    <p>Starts with specific examples / patterns to form a general rule.</p>
-    <p>Starts with general rules / facts / theorems to reach a specific conclusion.</p>
+    <p>Starts with <b>specific</b> examples / patterns to form a <b>general</b> rule.</p>
+    <p>Starts with <b>general</b> rules / facts / theorems to reach a <b>specific</b> conclusion.</p>
 
     <p><b>Reliability</b></p>
     <p>Conclusion is probable (can be proven false with one counter example).</p>
@@ -156,19 +156,17 @@ addToRoot(`
 <h4 class="aqua">3.1. Undefined vs. Defined Terms</h4>\
 <p>\
 <b>Undefined Terms (described, not formally defined):</b>
-
 • Point (location)
 • Line (straight path extending endlessly)
-• Plane (flat surface extending endlessly).
+• Plane (flat surface extending endlessly)
 
 <b>Defined Terms (built from undefined terms):</b>
-
 • Midpoint: Divides a segment into two equal parts.
 • Angle Bisector: A ray that divides an angle into two equal angles.
 • Perpendicular Lines: Lines that intersect to form 90\u00B0 right angles.
 </p>
 <h4 class="aqua">3.2. Common Postulates & Theorems:</h4>\
-<p>
+<p>\
 • Reflexive Property: A side or angle is congruent to itself (AB \u2245 AB). Used when two triangles share a side or angle.
 • Vertical Angles Theorem: Opposite angles formed by two intersecting lines are always congruent.
 • Segment / Angle Addition Postulate: The sum of the parts equals the whole (AB + BC = AC).
@@ -205,7 +203,7 @@ addToRoot(`\
 </div>
 `, false);
 
-addToRoot(`
+addToRoot(`\
 <p><i>Do note that congruence postulates/theorems such as AAA (Angle-Angle-Angle) and SSA (Side-Side-Angle) do NOT prove triangle congruence! (not real postulates/theorems)</i></p> 
 <h4 class="aqua">3.4. CPCTC</h4>\
 <p>\
@@ -572,21 +570,9 @@ x<sup>2</sup> + x - 72 = 0
 (x + 9)(x - 8) = 0
 <tab></tab>\u21B3 x = -9 or x = 8.
 Since they must be positive, the numbers are 8 and 9.
-</i></p>
+</i>
+
+<b>That's all! Thank you for using this website / reviewer and I hope for y'all to have high scores! :D
+<i>Sincerely, Criss Larsen C. Cayanan
+</i></b></p>\
 `);
-
-/* table template
-<div class="grid" style="--column: 2;">
-    <p><b></b></p>
-    <p><b></b></p>
-    <p><b></b></p>
-
-    <p><b></b></p>
-    <p><b></b></p>
-    <p></p>
-
-    <p></p>
-    <p></p>
-    <p></p>
-</div>
-*/
