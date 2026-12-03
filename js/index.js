@@ -64,10 +64,9 @@ function insertList(array){
 }
 
 const addToRoot = (string, newLineBreak=true) => mathRoot.innerHTML += newLineBreak ? string.replaceAll("\n","<br>") : string;
- 
 
 addToRoot(`\
-<h3>Overview for topics that are included in the Term Exam:</h3>\
+<h3 id="overview">Overview for topics that are included in the Term Exam:</h3>\
 <p>\
 
 <a href="#com1">1. Trapezoid & Kite Properties (3pts.)</a>
@@ -94,10 +93,13 @@ Identify key parts of a parabola, such as its vertex (turning point), intercepts
 <a href="#com8">8. Graphing & Transforming Parabolas (4pts.)</a>
 Sketch the graph of a quadratic equation. Explain how changing the numbers (a, h, and k) in vertex form shifts, stretches, or flips the curve.
 
-<a href="#com9">9. Quadratic Word Problems (3pts.)</a>
+<a href="#com9">9. Finding Zeros & Solving Quadratic Equations (4pts.)</a>
+Sketch the graph of a quadratic equation. Explain how changing the numbers (a, h, and k) in vertex form shifts, stretches, or flips the curve.
+
+<a href="#com10"10">10. Quadratic Word Problems (3pts.)</a>
 Apply quadratic functions and equations to solve real-life word problems.
 </p>\
-<h4 id="com1">1. Trapezoid & Kite Properties (3pts.)</h4>\
+<h4 id="com1"><a href="#overview">1. Trapezoid & Kite Properties (3pts.)</a></h4>\
 <h4 class="aqua">1.1. Trapezoid: </h4>\
 <img src="imgs/Trapezoid.png" class="trapezoid">
 `);
@@ -112,7 +114,7 @@ addToRoot(`
 insertList(kiteProperties);
 
 addToRoot(`
-<h4 id="com2">2. Reasoning & Quadrilateral Problems (3pts.)</h4>\
+<h4 id="com2"><a href="#overview">2. Reasoning & Quadrilateral Problems (3pts.)</a></h4>\
 <h4 class="aqua">2.1. Isosceles Trapezoid: </h4>\
 <img src="imgs/isosceles-trapezoid.png" class="trapezoid">
 `);
@@ -150,7 +152,7 @@ addToRoot(`
 `, false);
 
 addToRoot(`
-<h4 id="com3">3. Triangle Congruence & CPCTC (3pts.)</h4>\
+<h4 id="com3"><a href="#overview">3. Triangle Congruence & CPCTC (3pts.)</a></h4>\
 <h4 class="aqua">3.1. Undefined vs. Defined Terms</h4>\
 <p>\
 <b>Undefined Terms (described, not formally defined):</b>
@@ -213,7 +215,7 @@ When to use it: <b>ONLY AFTER</b> you have already proved two triangles are cong
 Once the triangles are proven identical, CPCTC lets you conclude that any other matching sides or angles are also equal.
 </p>\
 
-<h4 id="com4">4. Special Triangle Theorems (3pts.)</h4>\
+<h4 id="com4"><a href="#overview">4. Special Triangle Theorems (3pts.)</a></h4>\
 <h4 class="aqua">4.1. Isosceles Triangle Theorem</h4>\
 <p>\
 An isosceles triangle has at least two equal sides (legs) and one base.
@@ -238,7 +240,7 @@ A midline (or midsegment) connects the midpoints of two sides of a triangle. It 
 `);
 
 addToRoot(`
-<h4 id="com5">5. Geometric Constructions & Two-Column Proofs (10pts.)</h4><br>
+<h4 id="com5"><a href="#overview">5. Geometric Constructions & Two-Column Proofs (10pts.)</a></h4><br>
 <h4 class="aqua">5.1. Triangle Secondary Parts & Centers</h4>
 <div class="grid" style="--column: 3;">
     <p><b>Secondary Part</b></p>
@@ -313,7 +315,7 @@ Prove: <i>\u2220A \u2245 \u2220B</i>
 `, false);
 
 addToRoot(`
-<h4 id="com6">6. Modeling & Basic Quadratic Graphs (4pts.)</h4>\
+<h4 id="com6"><a href="#overview">6. Modeling & Basic Quadratic Graphs (4pts.)</a></h4>\
 <h4 class="aqua">6.1. Recognizing Quadratic Relationships</h4>
 <p>\
 A relationship is quadratic if the highest exponent of the variable is 2 (x<sup>2</sup>)).
@@ -354,7 +356,7 @@ addToRoot(`
 `)
 
 addToRoot(`
-<h4 id="com7">7. Parabola Features & Transforming Quadratic Forms</h4>
+<h4 id="com7"><a href="#overview">7. Parabola Features & Transforming Quadratic Forms (13pts.)</a></h4>
 <h4 class="aqua">7.1. Key Features of a Parabola</h4>
 <p>Given a parabola in <i>Vertex Form</i>, <i>y = a(x - h)<sup>2</sup> + k</i>:</p>
 <div class="grid" style="--column: 2;">
@@ -444,6 +446,46 @@ y = x<sup>2</sup> - 6x + 5</i>
 </i></p>
 `);
 
+addToRoot(`
+<h4 id="com8"><a href="#overview">8. Effects of Parameters (<i>a, h, k</i>) towards a Parabola (4pts.)</a></h4>
+<p>Starting from the parent function <i>y = x<sup>2</sup></i>, every parameter in Vertex Form, <i>y = a(x - h)<sup>2</sup> + k</i>, controls a specific transformation:</p>
+<div class="grid" style="--column: 2;">
+    <p><b>Parameter</b></p>
+    <p><b>What It Controls</b></p>
+    <p><b>Effect on the Parabola</b></p>
+
+    <p><b>Sign of <i>a</i></b></p>
+    <p><b>Reflection (Flip)</b></p>
+    <p>
+    <i>If a > 0</i>: Opens upward.<br>
+    <i>If a < 0</i>: Opens downward.
+    </p>
+
+    <p><b>Size of <i>|a|</i></b></p>
+    <p><b>Width (Stretch / Shrink)</b></p>
+    <p>
+    If <i>|a| > 1</i> (e.g., <i>2, -5</i>): Graph gets narrower (vertical stretch).<br>
+    If <i>0 < |a| < 1</i> (e.g., 1/2 -0.25</i>): Graph gets wider (vertical shrink/compression).
+    </p>
+
+    <p><b><i>h</i></b></p>
+    <p><b>Horizontal Shift (Left / Right)</b></p>
+    <p>
+    If <i>x - h</i>: Shifts right by <i>h</i> units.<br>
+    If <i>x + h</i>: Shifts left by <i>h</i> units.<br>
+    (Also shifts the Axis of Symmetry to <i>x = h</i>).
+    </p>
+
+    <p><b><i>k</i></b></p>
+    <p><b>Vertical Shift (Up / Down)</b></p>
+    <p>
+    If <i>+k</i>: Shifts up by <i>k</i> units.<br>
+    If <i>-k</i>: Shifts down by <i>k</i> units.<br>
+    (Also shifts the minimum/maximum value to <i>y = k</i>).
+    </p>
+</div>
+`, false);
+
 /* table template
 <div class="grid" style="--column: 2;">
     <p><b></b></p>
@@ -451,7 +493,7 @@ y = x<sup>2</sup> - 6x + 5</i>
     <p><b></b></p>
 
     <p><b></b></p>
-    <p></p>
+    <p><b></b></p>
     <p></p>
 
     <p></p>
