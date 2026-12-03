@@ -307,7 +307,7 @@ Prove: <i>\u2220A \u2245 \u2220B</i>
     <p>5. <i>CM \u2245 CM</i></p>
     <p>5. Reflexive Property</p>
 
-    <p>6. <i>\u2220MA \u2245 \u2220CMB</i></p>
+    <p>6. <i>\u2220CMA \u2245 \u2220CMB</i></p>
     <p>6. SAS Congruence Postulate</p>
 
     <p>7. <i>\u2220A \u2245 \u2220B</i></p>
