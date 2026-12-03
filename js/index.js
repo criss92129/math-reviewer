@@ -33,15 +33,15 @@ const proving = [
     `Start with "<b>Given</b>": Every proof begins with the information stated in the problem (Reason: Given).`,
     `
     Unpack vocabulary words: Look for keywords in the Given and translate them into congruent parts:<br>
-	<tab></tab>\u21B3 "<b>Midpoint</b>" -> Definition of Midpoint <br><tab></tab><tab></tab>(gives two equal segments).<br>
-	<tab></tab>\u21B3 "<b>Bisects</b>" -> Definition of Segment/Angle Bisector (gives two equal parts).<br>
-	<tab></tab>\u21B3 "<b>Perpendicular</b>" -> Definition of Perpendicular Lines <br><tab></tab><tab></tab>(gives 90\u00B0 right angles).
+	<tab></tab>\u21B3 "<b>Midpoint</b>" => Definition of Midpoint <br><tab></tab><tab></tab>(gives two equal segments).<br>
+	<tab></tab>\u21B3 "<b>Bisects</b>" => Definition of Segment/Angle Bisector (gives two equal parts).<br>
+	<tab></tab>\u21B3 "<b>Perpendicular</b>" => Definition of Perpendicular Lines <br><tab></tab><tab></tab>(gives 90\u00B0 right angles).
     `,
     `
     Look for hidden "free" parts in the diagram:<br>
-	<tab></tab>\u21B3 Shared side/angle -> Reflexive Property (BD \u2245 BD).<br>
-	<tab></tab>\u21B3 Bowtie/X-intersection -> Vertical Angles Theorem.<br>
-	<tab></tab>\u21B3 Parallel lines -> Alternate Interior Angles Theorem
+	<tab></tab>\u21B3 Shared side/angle => Reflexive Property (BD \u2245 BD).<br>
+	<tab></tab>\u21B3 Bowtie/X-intersection => Vertical Angles Theorem.<br>
+	<tab></tab>\u21B3 Parallel lines => Alternate Interior Angles Theorem
     `,
     `
     Conclude the proof:<br>
@@ -96,10 +96,7 @@ Sketch the graph of a quadratic equation. Explain how changing the numbers (a, h
 
 <a href="#com9">9. Quadratic Word Problems (3pts.)</a>
 Apply quadratic functions and equations to solve real-life word problems.
-</p>
-`);
-
-addToRoot(`\
+</p>\
 <h4 id="com1">1. Trapezoid & Kite Properties (3pts.)</h4>\
 <h4 class="aqua">1.1. Trapezoid: </h4>\
 <img src="imgs/Trapezoid.png" class="trapezoid">
@@ -123,8 +120,8 @@ addToRoot(`
 insertList(isoscelesTrapezoid);
 
 addToRoot(`
-<p>Trapezoid Midsegment (Median) Formula:</p>
-<img src="imgs/median-formula.png" class="formula">
+<p>Trapezoid Midsegment (Median) Formula:</p>\
+<img src="imgs/median-formula.png" class="formula"><br>
 <h4 class="aqua">2.2. Kite: </h4>\
 `);
 
@@ -343,7 +340,7 @@ addToRoot(`
 
     <p><i>y = a(x - b)<sup>2</sup></i></p>
     <p><i>(b, 0)</i></p>
-    <p>Shifts right <i>b</i> units (if <i>x - b</i>) or left <i>b</i> units (if <i>x + b</i>). (Reversed basically)</p>
+    <p>Shifts right <i>b</i> units if <i>x - b</i> or left <i>b</i> units if <i>x + b</i>. (Reversed basically)</p>
 </div>
 `, false);
 
@@ -354,6 +351,97 @@ addToRoot(`
 2. Pick two <i>x</i>-values to the left and two <i>x</i>-values to the right of the vertex and solve for <i>y</i>.
 3. Plot the 5 points and connect them with a smooth U-curve (never a sharp "V").
 </p>
+`)
+
+addToRoot(`
+<h4 id="com7">7. Parabola Features & Transforming Quadratic Forms</h4>
+<h4 class="aqua">7.1. Key Features of a Parabola</h4>
+<p>Given a parabola in <i>Vertex Form</i>, <i>y = a(x - h)<sup>2</sup> + k</i>:</p>
+<div class="grid" style="--column: 2;">
+    <p><b>Feature</b></p>
+    <p><b>How to Find It</b></p>
+    <p><b>Example:<br><i>y = 2(x - 3)<sup>2</sup> - 8</i></b></p>
+
+    <p><b>Opening Direction</b></p>
+    <p>
+    Look at the sign of <i>a</i>:<br>
+    \u21B3 <i>a > 0</i> (positive): Opens Upward<br>
+    \u21B3 <i>a < 0</i> (negative): Opens Downward
+    </p>
+    <p><i>a = 2 > 0 =></i> Opens Upward</p>
+
+    <p><b>Vertex</b></p>
+    <p><i>(h, k)</i> — Flip the sign inside parentheses, keep the sign outside.</p>
+    <p><i>(3, -8)</i></p>
+
+    <p><b>Axis of Symmetry (AoS)</b></p>
+    <p>Vertical line cutting the parabola in half: <i>x = h</i></p>
+    <p><i>x = 3</i></p>
+
+    <p><b>Minimum / Maximum Value</b></p>
+    <p>
+    Always the <i>y</i>-value of the vertex (<i>k</i>):<br>
+    \u21B3 Opens Up => </i> <b>Minimum</b> at <i>y = k</i><br>
+    \u21B3 Opens Down => </i> <b>Maximum</b> at <i>y = k</i>
+    </p>
+    <p><b>Minimum</b> value of <i>-8</i></p>
+
+    <p><b>Zeros / x-intercepts</b></p>
+    <p>Set <i>y = 0</i> and solve for <i>x</i> (points where graph crosses the x-axis).</p>
+    <p><i>0 = 2(x-3)<sup>2</sup> - 8 => x = 1, 5<br>Points: <i>(1, 0)</i> and <i>(5, 0)</i></i></p>
+
+    <p><b>y-intercept</b></p>
+    <p>Set <i>x = 0</i> and solve for <i>y</i> (point where graph crosses the y-axis).</p>
+    <p><i>y = 2(0-3)<sup>2</sup> - 8 = 10 => (0, 10)</i></p>
+
+    <p><b>Increasing & Decreasing Intervals</b></p>
+    <p>
+    Read the graph left to right, split at <i>x = h</i>:<br>
+    \u21B3 Opens Up: Decreasing on <i>(-\u221E, h)</i>, Increasing on <i>(h, \u221E)</i><br>
+    \u21B3 Opens Down: Increasing on <i>(-\u221E, h)</i>, Decreasing on <i>(h, \u221E)</i>
+    </p>
+    <p>
+    Decreasing: <i>(-\u221E, 3)</i><br>
+    Increasing: <i>(3, \u221E)</i>
+    </p>
+</div>
+`, false);
+
+addToRoot(`
+<h4 class="aqua">7.2. Transforming Quadratic Equation Forms</h4>
+<p>\
+To review, these are the forms of quadratic equations:
+Standard Form: <i>y = ax<sup>2</sup> + bx + c</i>
+Vertex Form: <i>y = a(x-h)<sup>2</sup> + k</i>
+</p>
+<h4 class="aqua">7.2.1. Standard Form => Vertex Form</h4>
+<p>\
+1. Group terms that include <i>x</i>.
+2. Take the coefficient of the linear term (<i>b</i>), halve it, then square it.
+3. Add the solution inside the parenthesis and subtract the solution outside of it.
+4. Factor the trinomial (<i>x<sup>2</sup> + bx + c</i> => (x + \u221Ac)<sup>2</sup>)
+5. Simplify, take note of the linear term's (<i>b</i>) polarity for <i>h</i>'s polarity.
+
+<b>Example</b>:<i>
+y = x<sup>2</sup> - 6x + 5</i>
+y = (x<sup>2</sup> - 6x ___) + 5 ___
+6 / 2 = 3<sup>2</sup> = 9
+y = (x<sup>2</sup> - 6x + 9) + 5 - 9
+y = (x - 3)<sup>2</sup> - 4 <small>*Remember to take note of the b's polarity!*</small>
+</i></p>
+<h4 class="aqua">7.2.2. Vertex Form => Standard Form</h4>
+<p>\
+1. Expand the squared binomial using this formula:
+<tab></tab>\u21B3 <i>(x \u00B1 y)<sup>2</sup> = x<sup>2</sup> + 2xy + y<sup>2</sup></i>
+2. Apply the distributive property of equality if <i>a</i> is greater than 1.
+3. Simplify.
+
+<b>Example</b>:<i>
+y = (x - 3)<sup>2</sup> - 4
+(x - 3)<sup>2</sup> => x<sup>2</sup> - 6x + 9
+y = x<sup>2</sup> - 6x + 9 - 4
+y = x<sup>2</sup> - 6x + 5</i>
+</i></p>
 `);
 
 /* table template
@@ -361,6 +449,10 @@ addToRoot(`
     <p><b></b></p>
     <p><b></b></p>
     <p><b></b></p>
+
+    <p><b></b></p>
+    <p></p>
+    <p></p>
 
     <p></p>
     <p></p>
