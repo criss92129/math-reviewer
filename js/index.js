@@ -570,9 +570,10 @@ x<sup>2</sup> + x - 72 = 0
 (x + 9)(x - 8) = 0
 <tab></tab>\u21B3 x = -9 or x = 8.
 Since they must be positive, the numbers are 8 and 9.
-</i>
+</i></p>
+<button id="downloadButton"><a href="Math 9 2nd Term Exam Reviewer.pdf" download="math-reviewer-by-criss.pdf">Download Reviewer!</a></button>
 
 <b>That's all! Thank you for using this website / reviewer and I hope for y'all to have high scores! :D
 <i>Sincerely, Criss Larsen C. Cayanan
-</i></b></p>\
+</i></b>
 `);
